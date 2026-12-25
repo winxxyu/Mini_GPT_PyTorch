@@ -1,6 +1,6 @@
 # 从零实现 Mini-GPT（PyTorch）
 
-[English](README.md) | **中文**
+[English](README.md) | **简体中文**
 
 基于 PyTorch 从零实现的 Decoder-only Transformer（`SelfAttentionHead → MultiHeadAttention → Pre-LN TransformerBlock → MiniGPT`），在 Tiny Shakespeare 数据集上进行训练，并附带针对注意力缩放与因果掩码的对照机制验证实验。
 
