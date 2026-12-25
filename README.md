@@ -1,6 +1,6 @@
 # Mini-GPT from Scratch (PyTorch)
 
-**English** | [中文](README_zh.md)
+**English** | [简体中文](README_zh.md)
 
 From-scratch PyTorch implementation of a decoder-only Transformer (`SelfAttentionHead → MultiHeadAttention → Pre-LN TransformerBlock → MiniGPT`) trained on Tiny Shakespeare, together with controlled mechanism verification experiments for attention scaling and causal masking.
 
