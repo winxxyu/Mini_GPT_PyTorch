@@ -21,7 +21,7 @@ From-scratch PyTorch implementation of a decoder-only Transformer (`SelfAttentio
 | Scaled ($QK^\top / \sqrt{d_k}$) | `0.8757` | `[0.4784, 0.1939, 0.0885, 0.0336, 0.2056]` (healthy) |
 
 ### 2. Causal Mask Leak Test (Perturb 5th Future Token to `999.0`)
-| Mask Mode | Max Output Diff on First 4 Tokens | Leakage? |
+| Mask Mode | Max Output Diff on First 4 Tokens | Leakage |
 | :--- | :---: | :--- |
 | `neg_inf` (fill `-inf`) | **`0.000000`** | None |
 | `zero` (fill `0.0`) | `322.783661` | Severe ($e^0 = 1$) |
